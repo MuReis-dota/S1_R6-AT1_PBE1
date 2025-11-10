@@ -38,7 +38,7 @@ const produtoModel = {
         const sql = 'SELECT * FROM produtos WHERE id_produto = ?;';
         const values = [pID];
         const [rows] = await pool.query(sql, values);
-        return rows;
+        return rows;z
     },
     /**
      * Inclui um item novo no banco de dados
